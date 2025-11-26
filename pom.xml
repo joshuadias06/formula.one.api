@@ -15,11 +15,7 @@
 
 	<modules>
 		<module>auth</module>
-		<module>drivers</module>
-		<module>leagues</module>
-		<module>picks</module>
-		<module>scoring</module>
-		<module>shared</module>
+		<module>score</module>
 	</modules>
 
 	<properties>

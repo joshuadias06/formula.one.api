@@ -7,7 +7,7 @@ import lombok.*;
 
 @Entity
 @Table(name = "usuarios")
-public class User {
+public class User{
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)

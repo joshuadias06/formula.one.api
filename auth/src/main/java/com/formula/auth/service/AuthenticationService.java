@@ -27,19 +27,16 @@ public class AuthenticationService {
     }
 
     public String authenticate(LoginDTO loginDTO) {
-        // Tentando autenticar o usuário
         try {
             authManager.authenticate(
                     new UsernamePasswordAuthenticationToken(loginDTO.email(), loginDTO.password())
             );
         } catch (BadCredentialsException e) {
-            throw new RuntimeException("Invalid email or password", e);  // Exceção caso a autenticação falhe
+            throw new RuntimeException("Invalid email or password", e);
         }
 
-        // Carregando os detalhes do usuário e gerando o JWT
         UserDetails user = userDetailsService.loadUserByUsername(loginDTO.email());
 
-        // Gerando o token JWT usando o serviço de JWT
         return jwtService.generateToken(user.getUsername());
     }
 }
