@@ -16,6 +16,7 @@
 	<modules>
 		<module>auth</module>
 		<module>score</module>
+        <module>picks</module>
 	</modules>
 
 	<properties>
